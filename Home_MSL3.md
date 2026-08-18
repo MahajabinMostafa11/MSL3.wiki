@@ -3,7 +3,7 @@ type: index
 up: "[[WIKI-INDEX]]"
 mondo: "MONDO:0026730"
 created: "2026-08-17"
-timestamp: "2026-08-18T00:07:07Z"
+timestamp: "2026-08-18T00:27:26Z"
 ---
 
 # MSL3
@@ -22,7 +22,11 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
      curated human-facing nav surface, not a comprehensive catalog —
      leave that to the Index. -->
 
-*No categories yet. Add them here as the wiki grows.*
+### MSL3 / Basilicata-Akhtar Syndrome
+
+- [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndrome) — the disease grounded by this project (MONDO:0026730)
+- [MSL3 Gene](MSL3-Gene) — the causal gene
+- [MSL Complex](MSL-Complex) — the chromatin-regulatory complex it belongs to
 
 ## Getting Started
 
