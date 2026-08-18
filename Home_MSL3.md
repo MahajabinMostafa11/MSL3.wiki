@@ -1,6 +1,9 @@
 ---
 type: index
 up: "[[WIKI-INDEX]]"
+mondo: "MONDO:0026730"
+created: "2026-08-17"
+timestamp: "2026-08-18T00:07:07Z"
 ---
 
 # MSL3

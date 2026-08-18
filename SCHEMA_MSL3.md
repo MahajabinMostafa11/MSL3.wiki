@@ -1,6 +1,8 @@
 ---
 type: reference
 up: "[[Home_MSL3]]"
+created: "2026-08-17"
+timestamp: "2026-08-18T00:07:07Z"
 ---
 
 # Wiki Schema — MSL3
@@ -46,12 +48,21 @@ tags: [topic-a, topic-b]
 **Required fields**:
 - `type:` — what kind of page this is (use `untyped` if unsure)
 - `up:` — parent page in the hierarchy (usually a category page or index)
+- `created:` — original creation date, `YYYY-MM-DD`. Set once when the page is
+  created; never updated afterward.
+- `timestamp:` — OKF-conformant (Google Cloud Open Knowledge Format spec,
+  June 2026), full UTC ISO 8601 datetime (`date -u +%Y-%m-%dT%H:%M:%SZ`).
+  Updated on every substantive edit to the page. There is no `modified:`
+  field — it was retired project-wide in favor of `timestamp:`.
 
 **Optional typed edges** (add when the relationship is clear):
 - `source:` — literature or raw source this page summarizes
 - `extends:` — concept or page this builds upon
 - `supports:` / `criticizes:` — claim or page this provides evidence for or against
 - `related:` — lateral connection (prefer specific edges above when possible)
+- `mondo:` — MONDO ontology id grounding the project (e.g. `MONDO:0026730`).
+  Single value on Home only — it grounds the project's whole disease/entity
+  identity, not a per-page edge.
 
 **Rules**:
 - Every page gets frontmatter — no exceptions
@@ -206,7 +217,9 @@ When new sources, experiments, or milestones arrive:
 
 1. Read the source material
 2. Discuss key takeaways with the user
-3. Create new pages or update existing ones (with frontmatter)
+3. Create new pages or update existing ones (with frontmatter). For any
+   EXISTING page whose content changes, set `timestamp:` to the current
+   UTC datetime (`date -u +%Y-%m-%dT%H:%M:%SZ`).
 4. Update cross-references on all affected pages
 5. Update `index_MSL3.md`
 6. Append to `log_MSL3.md`
