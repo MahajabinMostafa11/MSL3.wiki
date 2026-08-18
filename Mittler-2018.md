@@ -4,7 +4,7 @@ up: "[[Basilicata-Akhtar-Syndrome]]"
 concept: "[[Basilicata-Akhtar-Syndrome]]"
 defines: "[[Basilicata-Akhtar-Syndrome]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T00:25:01Z"
+timestamp: "2026-08-18T00:40:29Z"
 ---
 
 # Mittler 2018 — De novo mutations in MSL3 cause an X-linked syndrome marked by impaired histone H4 lysine 16 acetylation
@@ -23,6 +23,6 @@ The founding paper: first report that pathogenic *MSL3* variants cause a human d
 
 ## Why it matters here
 
-This is the paper the syndrome is effectively named for (Basilicata and Akhtar are among the authors) and establishes both the causal gene-disease link and the H4K16ac mechanism that every subsequent paper in this corpus references. It is the mechanistic anchor for [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndrome) and the reason the [MSL Complex](MSL-Complex) page exists as background.
+This is the paper the syndrome is effectively named for (Basilicata and Akhtar are among the authors) and establishes both the causal gene-disease link and the H4K16ac mechanism that every subsequent paper in this corpus references. It is the mechanistic anchor for [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndrome) and the reason the [MSL Complex](MSL-Complex) page exists as background. Its H4K16ac-loss finding is also the mechanistic baseline that [Haghshenas-2024](Haghshenas-2024) later contrasts against, showing MSL2-related disorder does *not* share it.
 
-See also: [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndrome), [MSL3 Gene](MSL3-Gene), [MSL Complex](MSL-Complex), [Volta-1999](Volta-1999), [Pena-2021](Pena-2021)
+See also: [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndrome), [MSL3 Gene](MSL3-Gene), [MSL Complex](MSL-Complex), [Volta-1999](Volta-1999), [Pena-2021](Pena-2021), [Haghshenas-2024](Haghshenas-2024)

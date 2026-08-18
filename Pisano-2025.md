@@ -4,7 +4,7 @@ up: "[[Basilicata-Akhtar-Syndrome]]"
 concept: "[[Basilicata-Akhtar-Syndrome]]"
 supports: "[[Basilicata-Akhtar-Syndrome]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T00:25:01Z"
+timestamp: "2026-08-18T00:40:29Z"
 ---
 
 # Pisanò 2025 — Prolonged Follow-Up in a 30-Year-Old Male With a Novel Pathogenic Variant in MSL3: A Case Report and a Brief Review of the Literature
@@ -23,6 +23,6 @@ The oldest reported case of [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndr
 
 ## Why it matters here
 
-Because it is the oldest reported patient, this paper is the primary evidence for the syndrome's adult natural history (leukoencephalopathy, movement-disorder features) — most of the corpus is pediatric case reports. The carbidopa-levodopa response is a novel, actionable treatment observation not present elsewhere in this literature set.
+Because it is the oldest reported patient, this paper is the primary evidence for the syndrome's adult natural history (leukoencephalopathy, movement-disorder features) — most of the corpus is pediatric case reports, including [Bahal-2024](Bahal-2024)'s 3-year-old. The carbidopa-levodopa response is a novel, actionable treatment observation not present elsewhere in this literature set.
 
-See also: [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndrome), [MSL3 Gene](MSL3-Gene), [Pena-2021](Pena-2021), [Wang-2025](Wang-2025)
+See also: [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndrome), [MSL3 Gene](MSL3-Gene), [Pena-2021](Pena-2021), [Wang-2025](Wang-2025), [Bahal-2024](Bahal-2024)

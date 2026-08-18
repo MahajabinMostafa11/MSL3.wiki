@@ -3,7 +3,7 @@ type: entity
 up: "[[Home_MSL3]]"
 partOf: "[[MSL-Complex]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T00:25:01Z"
+timestamp: "2026-08-18T00:40:29Z"
 ---
 
 # MSL3 Gene
@@ -26,5 +26,10 @@ timestamp: "2026-08-18T00:25:01Z"
 - Pathogenic variants are predominantly de novo loss-of-function (nonsense, frameshift, splice-site), clustering in the terminal eight exons ([Pena-2021](Pena-2021)). Truncating variants in the first five exons may be compensated by an alternative transcript.
 - The MRG (MORF-related gene) domain is specifically intolerant to loss-of-function variants and is critical to MSL3 activity — both novel variants reported by [Wang-2025](Wang-2025) fall in this domain, consistent with all previously reported deleterious variants.
 - Both males and females are affected; this is unusual for many X-linked disorders and reflects incomplete/variable X-inactivation effects on MSL3 dosage.
+- Individual reported variants include a hemizygous exon 8 single-base-pair deletion ([Bahal-2024](Bahal-2024)) and a de novo hemizygous nonsense variant, NP_523353.2:p.(Trp431*) ([Pisano-2025](Pisano-2025)).
 
-See also: [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndrome), [MSL Complex](MSL-Complex), [Volta-1999](Volta-1999), [Mittler-2018](Mittler-2018), [Pena-2021](Pena-2021), [Wang-2025](Wang-2025)
+## Differential diagnosis
+
+*MSL2*, another subunit of the same [MSL complex](MSL-Complex), causes a molecularly distinct neurodevelopmental disorder that does not share MSL3's H4K16ac-loss mechanism ([Haghshenas-2024](Haghshenas-2024)) — relevant when an MSL-complex-adjacent phenotype does not resolve to an *MSL3* variant.
+
+See also: [Basilicata-Akhtar Syndrome](Basilicata-Akhtar-Syndrome), [MSL Complex](MSL-Complex), [Volta-1999](Volta-1999), [Mittler-2018](Mittler-2018), [Pena-2021](Pena-2021), [Wang-2025](Wang-2025), [Bahal-2024](Bahal-2024), [Pisano-2025](Pisano-2025), [Capawana-2025](Capawana-2025), [Haghshenas-2024](Haghshenas-2024)
